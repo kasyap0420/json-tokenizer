@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+benchmark_output/
+stress_test_10k.json
+decoded_data.json
+encoded_data.json
+token_map.json
+benchmark_report.json
+benchmark_report.txt
